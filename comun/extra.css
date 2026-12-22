@@ -1,0 +1,28 @@
+
+/* ejercicios de inglés */
+.ruta{grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr))}.nodo b{font-size:19px;width:70px;height:64px}
+.mascota.peq{width:96px;height:112px}
+.tar{display:grid;gap:2px;font-size:16px;color:var(--soft)}.tar b{font:600 19px Fredoka,sans-serif;color:var(--ink)}
+.texto{background:var(--fill);border-radius:18px;padding:16px 18px;display:grid;gap:12px;font-size:17px;line-height:1.6}.texto.hue{display:block;line-height:2.5}.texto.grande{font-size:20px}
+.hue select,.hue input,.casa select{display:inline-block;width:auto;max-width:100%;min-height:42px;padding:4px 8px;font-size:16px;vertical-align:middle}.hue input{width:9.500em}.hue input.largo{width:min(100%,22em)}
+.hin{white-space:nowrap}.hin b{margin-left:6px;font-size:15px;background:var(--sol);color:#171a24;border-radius:6px;padding:2px 7px}
+select.bien,input.bien,.hueco.bien{border-color:var(--ok)!important;background:var(--okbg)!important;color:var(--ok)!important;opacity:1}select.mal,input.mal,.hueco.mal{border-color:var(--no)!important;background:var(--nobg)!important;color:var(--no)!important;opacity:1}
+.hueco{min-width:84px;min-height:42px;padding:2px 12px;border:2px dashed var(--soft);border-radius:12px;background:var(--card);font-size:16px;line-height:1.2;vertical-align:middle}.hueco.lleno{border-style:solid;border-color:var(--act)}
+.chip:disabled{opacity:.35;cursor:default}.banco{gap:8px}
+.clave{font:600 20px Fredoka,sans-serif;background:var(--sol);color:#171a24;border-radius:8px;padding:4px 12px}
+.preg{display:grid;gap:12px}.preg+.preg{padding-top:18px;border-top:2px solid var(--line)}.preg .enun{font-size:clamp(19px,2.8vw,23px)}
+.opsC{display:grid;gap:10px}.opsC b{font-family:Fredoka,sans-serif}.casa{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px 0;border-top:2px solid var(--line);font-weight:600}
+.enun2{display:grid;gap:8px;font-weight:600;font-size:18px}.puntos{margin:0;padding-left:22px}
+.audio{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--cielo);border-radius:18px;padding:16px}.audio .pl,.mic{display:inline-flex;gap:10px;align-items:center}.audio .sua{color:var(--ink);width:100%}.audio .pista{width:100%}.vel{gap:8px}
+.voz{display:grid;gap:12px;justify-items:start}.reloj2{font-size:18px;font-weight:600}.mic.on{background:#d3222a;color:#fff;box-shadow:none}
+textarea{resize:vertical;line-height:1.5}
+.ord{list-style:none;margin:0;padding:0;display:grid;gap:10px}.ord li{display:flex;gap:8px;align-items:center;border:2px solid var(--line);border-radius:16px;padding:10px 12px;background:var(--card)}.ord span{flex:1}.ord button{width:44px;height:44px;flex:none;border-radius:12px;border:2px solid var(--line);background:var(--fill);font-size:20px}.ord button:disabled{opacity:.3}
+.texto.pals{display:block;line-height:2}.pals button{border:0;background:none;padding:3px 2px;font:400 17px/1.4 "Nunito Sans",sans-serif;border-radius:6px;color:inherit}.pals .sel{background:var(--sol);color:#171a24}.pals .bien{background:var(--okbg);color:var(--ok);font-weight:700}.pals .mal{background:var(--nobg);color:var(--no);text-decoration:line-through}.pals .falta{outline:2px solid var(--no)}
+mark.falta{background:var(--nobg);color:var(--no);border-radius:5px;padding:0 4px;font-weight:700}.pie .cmp{color:var(--ink);font-size:17px}
+.soluc{list-style:none;margin:0;padding:0;display:grid;gap:8px}.soluc span{opacity:.85}.soluc small{display:block;font-size:15px;color:var(--ink)}.soluc .si b{color:var(--ok)}.soluc .no b{color:var(--no)}
+.pie .tt{font:600 22px Fredoka,sans-serif}.pie details{border:0}.pie details p{color:var(--ink)}.pie{max-height:50vh}
+.fig{margin:0;border:2px solid var(--line);border-radius:18px;padding:14px;display:grid;gap:8px}.fig figcaption{font:600 18px Fredoka,sans-serif}.fig svg{width:100%;height:auto}.fig text{font:700 15px "Nunito Sans",sans-serif;text-anchor:middle;fill:var(--ink)}.pto{display:inline-block;width:14px;height:14px;border-radius:4px;margin:0 6px 0 10px;vertical-align:-2px}
+.pasos{margin:0;padding-left:24px;display:grid;gap:8px}
+.meter.meta::after{left:var(--o)}.barraD small{color:var(--soft);font-size:15px}
+.rev{display:block}.rev details[open]{padding-bottom:14px}.fin .rev summary{text-align:left}
+.txt .btn.b2{color:var(--ink)}.banda .info p{max-width:38ch}

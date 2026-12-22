@@ -1,0 +1,9 @@
+# Generados por armar.sh
+pte/motor.js
+pte/estilo.css
+c1/motor.js
+c1/estilo.css
+
+pruebas/capturas/
+node_modules/
+.env*
